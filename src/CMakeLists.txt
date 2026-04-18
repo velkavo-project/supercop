@@ -1,4 +1,4 @@
-# Copyright (c) 2020, The Monero Project
+# Copyright (c) 2020, Velkavo
 #
 # All rights reserved.
 #

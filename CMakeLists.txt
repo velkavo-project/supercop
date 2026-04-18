@@ -1,4 +1,4 @@
-# Copyright (c) 2020, The Monero Project
+# Copyright (c) 2020, Velkavo
 #
 # All rights reserved.
 #
@@ -27,12 +27,12 @@
 # THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 cmake_minimum_required(VERSION 2.8.7)
-project(monero-crypto)
+project(velkavo-crypto)
 enable_language(ASM C)
 include(intree.cmake)
 
-add_library(monero-crypto $<TARGET_OBJECTS:monero-crypto-intree>)
+add_library(velkavo-crypto $<TARGET_OBJECTS:velkavo-crypto-intree>)
 
-INSTALL(FILES "${CMAKE_CURRENT_SOURCE_DIR}/include/monero/crypto/${MONERO_CRYPTO_LIBRARY}.h" DESTINATION "include/monero/crypto")
-INSTALL(FILES "${CMAKE_BINARY_DIR}/include/monero/crypto.h" DESTINATION "include/monero")
-INSTALL(TARGETS monero-crypto LIBRARY)
+INSTALL(FILES "${CMAKE_CURRENT_SOURCE_DIR}/include/velkavo/crypto/${VELKAVO_CRYPTO_LIBRARY}.h" DESTINATION "include/velkavo/crypto")
+INSTALL(FILES "${CMAKE_BINARY_DIR}/include/velkavo/crypto.h" DESTINATION "include/velkavo")
+INSTALL(TARGETS velkavo-crypto LIBRARY)
